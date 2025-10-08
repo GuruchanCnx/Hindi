@@ -1,0 +1,1075 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hindi Learning Journey - 6-Month Curriculum</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Hind:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #f97316;
+            --primary-dark: #ea580c;
+            --secondary: #2563eb;
+            --dark: #1e293b;
+            --light: #f8fafc;
+            --gray: #64748b;
+            --success: #10b981;
+            --warning: #f59e0b;
+            --danger: #ef4444;
+            --border-radius: 12px;
+            --shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+            --transition: all 0.3s ease;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background: linear-gradient(135deg, #f8fafc, #e2e8f0);
+            color: var(--dark);
+            line-height: 1.6;
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 0;
+            margin-bottom: 30px;
+            border-bottom: 2px solid var(--primary);
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        
+        .logo h1 {
+            font-size: 1.8rem;
+            color: var(--primary);
+            font-weight: 700;
+        }
+        
+        .logo i {
+            font-size: 2.2rem;
+            color: var(--primary);
+        }
+        
+        .user-controls {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+        
+        .btn {
+            padding: 12px 24px;
+            border-radius: var(--border-radius);
+            font-weight: 600;
+            cursor: pointer;
+            border: none;
+            transition: var(--transition);
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .btn-primary {
+            background: var(--primary);
+            color: white;
+        }
+        
+        .btn-primary:hover {
+            background: var(--primary-dark);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow);
+        }
+        
+        .btn-secondary {
+            background: var(--secondary);
+            color: white;
+        }
+        
+        .btn-secondary:hover {
+            background: #1d4ed8;
+            transform: translateY(-2px);
+            box-shadow: var(--shadow);
+        }
+        
+        .btn-outline {
+            background: transparent;
+            border: 2px solid var(--primary);
+            color: var(--primary);
+        }
+        
+        .btn-outline:hover {
+            background: var(--primary);
+            color: white;
+        }
+        
+        .progress-container {
+            background: white;
+            border-radius: var(--border-radius);
+            padding: 30px;
+            margin-bottom: 30px;
+            box-shadow: var(--shadow);
+        }
+        
+        .progress-header {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 20px;
+        }
+        
+        .progress-title {
+            font-size: 1.4rem;
+            font-weight: 600;
+            color: var(--dark);
+        }
+        
+        .progress-bar {
+            height: 20px;
+            background: #e2e8f0;
+            border-radius: 10px;
+            overflow: hidden;
+            margin-bottom: 15px;
+        }
+        
+        .progress-fill {
+            height: 100%;
+            background: var(--primary);
+            border-radius: 10px;
+            width: 45%;
+            transition: width 0.5s ease;
+        }
+        
+        .progress-details {
+            display: flex;
+            justify-content: space-between;
+            color: var(--gray);
+            font-size: 0.9rem;
+        }
+        
+        .curriculum-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 25px;
+            margin-bottom: 40px;
+        }
+        
+        .month-card {
+            background: white;
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+        }
+        
+        .month-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+        }
+        
+        .card-header {
+            background: var(--primary);
+            color: white;
+            padding: 20px;
+            font-size: 1.3rem;
+            font-weight: 600;
+        }
+        
+        .card-body {
+            padding: 20px;
+        }
+        
+        .card-section {
+            margin-bottom: 20px;
+        }
+        
+        .section-title {
+            font-size: 1.1rem;
+            font-weight: 600;
+            margin-bottom: 10px;
+            color: var(--secondary);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .section-content {
+            padding-left: 28px;
+            font-size: 0.95rem;
+            color: var(--dark);
+        }
+        
+        .section-content li {
+            margin-bottom: 6px;
+        }
+        
+        .tools-container {
+            background: white;
+            border-radius: var(--border-radius);
+            padding: 30px;
+            box-shadow: var(--shadow);
+            margin-bottom: 30px;
+        }
+        
+        .tools-title {
+            font-size: 1.4rem;
+            font-weight: 600;
+            margin-bottom: 25px;
+            color: var(--dark);
+            text-align: center;
+        }
+        
+        .tools-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+        }
+        
+        .tool-card {
+            background: #f1f5f9;
+            border-radius: var(--border-radius);
+            padding: 25px;
+            text-align: center;
+            transition: var(--transition);
+        }
+        
+        .tool-card:hover {
+            background: #e2e8f0;
+            transform: translateY(-3px);
+        }
+        
+        .tool-icon {
+            font-size: 3rem;
+            color: var(--primary);
+            margin-bottom: 15px;
+        }
+        
+        .tool-title {
+            font-size: 1.2rem;
+            font-weight: 600;
+            margin-bottom: 15px;
+            color: var(--dark);
+        }
+        
+        .tool-description {
+            color: var(--gray);
+            margin-bottom: 20px;
+            font-size: 0.95rem;
+        }
+        
+        footer {
+            text-align: center;
+            padding: 30px 0;
+            color: var(--gray);
+            font-size: 0.9rem;
+            border-top: 1px solid #e2e8f0;
+            margin-top: 40px;
+        }
+        
+        .voice-selector {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin: 15px 0;
+        }
+        
+        .voice-option {
+            padding: 10px 20px;
+            border: 2px solid #cbd5e1;
+            border-radius: 30px;
+            cursor: pointer;
+            transition: var(--transition);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .voice-option.active {
+            border-color: var(--primary);
+            background: rgba(249, 115, 22, 0.1);
+        }
+        
+        .recording-container {
+            background: #f1f5f9;
+            border-radius: var(--border-radius);
+            padding: 20px;
+            margin: 25px 0;
+            text-align: center;
+        }
+        
+        .recording-title {
+            font-size: 1.2rem;
+            margin-bottom: 15px;
+            color: var(--dark);
+        }
+        
+        .recording-controls {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+        
+        .record-btn {
+            background: var(--danger);
+            color: white;
+            border-radius: 50%;
+            width: 60px;
+            height: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+        
+        .record-btn.recording {
+            animation: pulse 1.5s infinite;
+        }
+        
+        @keyframes pulse {
+            0% { box-shadow: 0 0 0 0 rgba(239, 68, 68, 0.7); }
+            70% { box-shadow: 0 0 0 15px rgba(239, 68, 68, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(239, 68, 68, 0); }
+        }
+        
+        .play-btn {
+            background: var(--success);
+            color: white;
+            border-radius: 50%;
+            width: 60px;
+            height: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+        }
+        
+        .comparison-container {
+            display: flex;
+            justify-content: space-around;
+            margin-top: 20px;
+        }
+        
+        .comparison-item {
+            text-align: center;
+            width: 45%;
+        }
+        
+        .comparison-title {
+            font-weight: 600;
+            margin-bottom: 10px;
+            color: var(--dark);
+        }
+        
+        .waveform {
+            height: 80px;
+            background: #e2e8f0;
+            border-radius: 8px;
+            margin-bottom: 10px;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .waveform-bar {
+            position: absolute;
+            bottom: 0;
+            width: 4px;
+            background: var(--primary);
+            border-radius: 2px 2px 0 0;
+        }
+        
+        .flashcards-container {
+            background: white;
+            border-radius: var(--border-radius);
+            padding: 30px;
+            box-shadow: var(--shadow);
+            margin-top: 30px;
+        }
+        
+        .flashcards-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+        
+        .flashcard {
+            background: #f8fafc;
+            border: 1px solid #e2e8f0;
+            border-radius: var(--border-radius);
+            height: 250px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            perspective: 1000px;
+            cursor: pointer;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .flashcard-content {
+            text-align: center;
+            padding: 20px;
+            font-size: 1.8rem;
+            font-weight: 600;
+            color: var(--dark);
+            transition: transform 0.6s;
+            transform-style: preserve-3d;
+            width: 100%;
+            height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .flashcard.flipped .flashcard-content {
+            transform: rotateY(180deg);
+        }
+        
+        .flashcard-front, .flashcard-back {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            backface-visibility: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            padding: 30px;
+        }
+        
+        .flashcard-back {
+            transform: rotateY(180deg);
+            background: var(--primary);
+            color: white;
+        }
+        
+        .hindi-text {
+            font-family: 'Hind', sans-serif;
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+        }
+        
+        .flashcard-nav {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 25px;
+        }
+        
+        .quiz-container {
+            background: white;
+            border-radius: var(--border-radius);
+            padding: 30px;
+            box-shadow: var(--shadow);
+            margin-top: 30px;
+        }
+        
+        .quiz-question {
+            font-size: 1.2rem;
+            margin-bottom: 25px;
+            font-weight: 500;
+        }
+        
+        .quiz-options {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+            margin-bottom: 25px;
+        }
+        
+        .quiz-option {
+            padding: 15px;
+            border: 2px solid #cbd5e1;
+            border-radius: var(--border-radius);
+            cursor: pointer;
+            transition: var(--transition);
+        }
+        
+        .quiz-option:hover {
+            border-color: var(--primary);
+        }
+        
+        .quiz-option.selected {
+            border-color: var(--primary);
+            background: rgba(249, 115, 22, 0.1);
+        }
+        
+        .quiz-controls {
+            display: flex;
+            justify-content: space-between;
+        }
+        
+        @media (max-width: 768px) {
+            .curriculum-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .quiz-options {
+                grid-template-columns: 1fr;
+            }
+            
+            .comparison-container {
+                flex-direction: column;
+                align-items: center;
+                gap: 20px;
+            }
+            
+            .comparison-item {
+                width: 100%;
+            }
+            
+            header {
+                flex-direction: column;
+                gap: 15px;
+                text-align: center;
+            }
+            
+            .user-controls {
+                width: 100%;
+                justify-content: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">
+                <i class="fas fa-language"></i>
+                <h1>Hindi Learning Journey</h1>
+            </div>
+            <div class="user-controls">
+                <div class="user-info">
+                    <i class="fas fa-user-circle"></i> Priya Sharma
+                </div>
+                <button class="btn btn-outline">
+                    <i class="fas fa-cog"></i> Settings
+                </button>
+                <button class="btn btn-primary">
+                    <i class="fas fa-sign-out-alt"></i> Logout
+                </button>
+            </div>
+        </header>
+        
+        <div class="progress-container">
+            <div class="progress-header">
+                <div class="progress-title">Your Learning Progress</div>
+                <div>45% Completed</div>
+            </div>
+            <div class="progress-bar">
+                <div class="progress-fill"></div>
+            </div>
+            <div class="progress-details">
+                <div>Current Level: Beginner</div>
+                <div>Next Milestone: Month 3</div>
+            </div>
+        </div>
+        
+        <div class="tools-container">
+            <div class="tools-title">Learning Tools</div>
+            <div class="tools-grid">
+                <div class="tool-card">
+                    <div class="tool-icon">
+                        <i class="fas fa-microphone-alt"></i>
+                    </div>
+                    <div class="tool-title">Pronunciation Practice</div>
+                    <div class="tool-description">
+                        Record your voice and compare with native speakers to improve pronunciation.
+                    </div>
+                    <button class="btn btn-primary">
+                        Try Now <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+                
+                <div class="tool-card">
+                    <div class="tool-icon">
+                        <i class="fas fa-question-circle"></i>
+                    </div>
+                    <div class="tool-title">Interactive Quizzes</div>
+                    <div class="tool-description">
+                        Test your knowledge with quizzes after each lesson to reinforce learning.
+                    </div>
+                    <button class="btn btn-primary">
+                        Take Quiz <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+                
+                <div class="tool-card">
+                    <div class="tool-icon">
+                        <i class="fas fa-layer-group"></i>
+                    </div>
+                    <div class="tool-title">Flashcards</div>
+                    <div class="tool-description">
+                        Review vocabulary and phrases from your last lesson with interactive flashcards.
+                    </div>
+                    <button class="btn btn-primary">
+                        Review Now <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <h2 class="tools-title">6-Month Hindi Curriculum</h2>
+        <div class="curriculum-grid">
+            <!-- Month 1 -->
+            <div class="month-card">
+                <div class="card-header">Month 1: Introduction to Hindi</div>
+                <div class="card-body">
+                    <div class="card-section">
+                        <div class="section-title">
+                            <i class="fas fa-film"></i> Videos
+                        </div>
+                        <div class="section-content">
+                            <ul>
+                                <li>Introduction to Devanagari script</li>
+                                <li>Basic pronunciation and phonetics</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="card-section">
+                        <div class="section-title">
+                            <i class="fas fa-file-pdf"></i> PDFs
+                        </div>
+                        <div class="section-content">
+                            <ul>
+                                <li>Devanagari alphabet chart</li>
+                                <li>Basic vocabulary list</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="card-section">
+                        <div class="section-title">
+                            <i class="fas fa-check-circle"></i> Completed
+                        </div>
+                        <div class="section-content">
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 100%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Month 2 -->
+            <div class="month-card">
+                <div class="card-header">Month 2: Building Foundations</div>
+                <div class="card-body">
+                    <div class="card-section">
+                        <div class="section-title">
+                            <i class="fas fa-film"></i> Videos
+                        </div>
+                        <div class="section-content">
+                            <ul>
+                                <li>Pronunciation practice</li>
+                                <li>Common phrases</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="card-section">
+                        <div class="section-title">
+                            <i class="fas fa-file-pdf"></i> PDFs
+                        </div>
+                        <div class="section-content">
+                            <ul>
+                                <li>Grammar rules for present tense</li>
+                                <li>Vocabulary lists (family, food)</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="card-section">
+                        <div class="section-title">
+                            <i class="fas fa-check-circle"></i> Completed
+                        </div>
+                        <div class="section-content">
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 85%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Month 3 -->
+            <div class="month-card">
+                <div class="card-header">Month 3: Expanding Knowledge</div>
+                <div class="card-body">
+                    <div class="card-section">
+                        <div class="section-title">
+                            <i class="fas fa-film"></i> Videos
+                        </div>
+                        <div class="section-content">
+                            <ul>
+                                <li>Intermediate grammar concepts</li>
+                                <li>Conversation practice</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="card-section">
+                        <div class="section-title">
+                            <i class="fas fa-file-pdf"></i> PDFs
+                        </div>
+                        <div class="section-content">
+                            <ul>
+                                <li>Sentence structure exercises</li>
+                                <li>Vocabulary lists (emotions, travel)</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="card-section">
+                        <div class="section-title">
+                            <i class="fas fa-check-circle"></i> Completed
+                        </div>
+                        <div class="section-content">
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 30%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Month 4 -->
+            <div class="month-card">
+                <div class="card-header">Month 4: Intermediate Concepts</div>
+                <div class="card-body">
+                    <div class="card-section">
+                        <div class="section-title">
+                            <i class="fas fa-film"></i> Videos
+                        </div>
+                        <div class="section-content">
+                            <ul>
+                                <li>Advanced grammar topics</li>
+                                <li>Cultural dialogues</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="card-section">
+                        <div class="section-title">
+                            <i class="fas fa-file-pdf"></i> PDFs
+                        </div>
+                        <div class="section-content">
+                            <ul>
+                                <li>Grammar rules for future tense</li>
+                                <li>Vocabulary lists (shopping, hobbies)</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="card-section">
+                        <div class="section-title">
+                            <i class="fas fa-check-circle"></i> Completed
+                        </div>
+                        <div class="section-content">
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 5%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Month 5 -->
+            <div class="month-card">
+                <div class="card-header">Month 5: Complex Structures</div>
+                <div class="card-body">
+                    <div class="card-section">
+                        <div class="section-title">
+                            <i class="fas fa-film"></i> Videos
+                        </div>
+                        <div class="section-content">
+                            <ul>
+                                <li>Conversational Hindi</li>
+                                <li>Advanced pronunciation</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="card-section">
+                        <div class="section-title">
+                            <i class="fas fa-file-pdf"></i> PDFs
+                        </div>
+                        <div class="section-content">
+                            <ul>
+                                <li>Complex sentence structures</li>
+                                <li>Vocabulary lists (work, technology)</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="card-section">
+                        <div class="section-title">
+                            <i class="fas fa-check-circle"></i> Completed
+                        </div>
+                        <div class="section-content">
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 0%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Month 6 -->
+            <div class="month-card">
+                <div class="card-header">Month 6: Mastery and Fluency</div>
+                <div class="card-body">
+                    <div class="card-section">
+                        <div class="section-title">
+                            <i class="fas fa-film"></i> Videos
+                        </div>
+                        <div class="section-content">
+                            <ul>
+                                <li>Real-life conversation scenarios</li>
+                                <li>Advanced cultural topics</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="card-section">
+                        <div class="section-title">
+                            <i class="fas fa-file-pdf"></i> PDFs
+                        </div>
+                        <div class="section-content">
+                            <ul>
+                                <li>Comprehensive grammar review</li>
+                                <li>Vocabulary lists (cultural terms)</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="card-section">
+                        <div class="section-title">
+                            <i class="fas fa-check-circle"></i> Completed
+                        </div>
+                        <div class="section-content">
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 0%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Pronunciation Practice Section -->
+        <div class="tools-container">
+            <div class="tools-title">Pronunciation Practice</div>
+            
+            <div class="voice-selector">
+                <div class="voice-option active">
+                    <i class="fas fa-female"></i> Female Voice
+                </div>
+                <div class="voice-option">
+                    <i class="fas fa-male"></i> Male Voice
+                </div>
+            </div>
+            
+            <div class="recording-container">
+                <div class="recording-title">Practice: Basic Greetings</div>
+                <p>Click the record button and say: "Namaste, kaise ho?" (Hello, how are you?)</p>
+                
+                <div class="recording-controls">
+                    <div class="play-btn" id="playTeacher">
+                        <i class="fas fa-play"></i>
+                    </div>
+                    <div class="record-btn" id="recordButton">
+                        <i class="fas fa-microphone"></i>
+                    </div>
+                    <div class="play-btn" id="playUser" style="display: none;">
+                        <i class="fas fa-play"></i>
+                    </div>
+                </div>
+                
+                <div class="comparison-container">
+                    <div class="comparison-item">
+                        <div class="comparison-title">Teacher's Pronunciation</div>
+                        <div class="waveform" id="teacherWaveform"></div>
+                        <div>Clear and natural</div>
+                    </div>
+                    <div class="comparison-item">
+                        <div class="comparison-title">Your Recording</div>
+                        <div class="waveform" id="userWaveform"></div>
+                        <div id="recordingStatus">Not recorded yet</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Flashcards Section -->
+        <div class="flashcards-container">
+            <div class="flashcards-header">
+                <div class="tools-title">Flashcards: Last Lesson</div>
+                <div class="btn btn-secondary">
+                    <i class="fas fa-sync-alt"></i> Shuffle
+                </div>
+            </div>
+            
+            <div class="flashcard" id="flashcard">
+                <div class="flashcard-content">
+                    <div class="flashcard-front">
+                        <div class="hindi-text">नमस्ते</div>
+                        <div>Tap to flip</div>
+                    </div>
+                    <div class="flashcard-back">
+                        <div class="hindi-text">नमस्ते</div>
+                        <div>Namaste</div>
+                        <div>Hello / Greetings</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="flashcard-nav">
+                <button class="btn btn-outline">
+                    <i class="fas fa-arrow-left"></i> Previous
+                </button>
+                <button class="btn btn-primary">
+                    <i class="fas fa-volume-up"></i> Pronounce
+                </button>
+                <button class="btn btn-outline">
+                    Next <i class="fas fa-arrow-right"></i>
+                </button>
+            </div>
+        </div>
+        
+        <!-- Quiz Section -->
+        <div class="quiz-container">
+            <div class="tools-title">Quiz: What have you learned?</div>
+            
+            <div class="quiz-question">
+                What is the correct translation of "How are you?" in Hindi?
+            </div>
+            
+            <div class="quiz-options">
+                <div class="quiz-option">तुम कौन हो? (Tum kaun ho?)</div>
+                <div class="quiz-option selected">तुम कैसे हो? (Tum kaise ho?)</div>
+                <div class="quiz-option">तुम कहाँ हो? (Tum kahaan ho?)</div>
+                <div class="quiz-option">तुम कब आए? (Tum kab aaye?)</div>
+            </div>
+            
+            <div class="quiz-controls">
+                <button class="btn btn-outline">
+                    <i class="fas fa-arrow-left"></i> Previous Question
+                </button>
+                <button class="btn btn-primary">
+                    Next Question <i class="fas fa-arrow-right"></i>
+                </button>
+            </div>
+        </div>
+        
+        <footer>
+            <p>© 2023 Hindi Learning Journey. All rights reserved.</p>
+            <p>6-Month Hindi Language Curriculum - Beginner to Intermediate Level</p>
+        </footer>
+    </div>
+
+    <script>
+        // Flashcard flip functionality
+        document.getElementById('flashcard').addEventListener('click', function() {
+            this.classList.toggle('flipped');
+        });
+        
+        // Voice recording simulation
+        const recordButton = document.getElementById('recordButton');
+        const playTeacher = document.getElementById('playTeacher');
+        const playUser = document.getElementById('playUser');
+        const recordingStatus = document.getElementById('recordingStatus');
+        
+        recordButton.addEventListener('click', function() {
+            if (this.classList.contains('recording')) {
+                this.classList.remove('recording');
+                this.innerHTML = '<i class="fas fa-microphone"></i>';
+                recordingStatus.textContent = "Recording complete!";
+                playUser.style.display = 'flex';
+                
+                // Generate waveform for user recording
+                generateWaveform('userWaveform');
+            } else {
+                this.classList.add('recording');
+                this.innerHTML = '<i class="fas fa-square"></i>';
+                recordingStatus.textContent = "Recording...";
+                playUser.style.display = 'none';
+            }
+        });
+        
+        playTeacher.addEventListener('click', function() {
+            generateWaveform('teacherWaveform');
+        });
+        
+        playUser.addEventListener('click', function() {
+            generateWaveform('userWaveform');
+        });
+        
+        // Voice selection
+        document.querySelectorAll('.voice-option').forEach(option => {
+            option.addEventListener('click', function() {
+                document.querySelectorAll('.voice-option').forEach(opt => {
+                    opt.classList.remove('active');
+                });
+                this.classList.add('active');
+            });
+        });
+        
+        // Quiz option selection
+        document.querySelectorAll('.quiz-option').forEach(option => {
+            option.addEventListener('click', function() {
+                document.querySelectorAll('.quiz-option').forEach(opt => {
+                    opt.classList.remove('selected');
+                });
+                this.classList.add('selected');
+            });
+        });
+        
+        // Function to generate a random waveform
+        function generateWaveform(elementId) {
+            const waveform = document.getElementById(elementId);
+            waveform.innerHTML = '';
+            
+            const width = waveform.clientWidth;
+            const barCount = Math.floor(width / 8);
+            
+            for (let i = 0; i < barCount; i++) {
+                const bar = document.createElement('div');
+                bar.classList.add('waveform-bar');
+                
+                // Random height for visual effect
+                const height = 20 + Math.random() * 60;
+                bar.style.height = height + 'px';
+                bar.style.left = (i * 8) + 'px';
+                
+                waveform.appendChild(bar);
+            }
+        }
+        
+        // Initialize waveforms
+        window.onload = function() {
+            generateWaveform('teacherWaveform');
+        };
+    </script>
+</body>
+</html>
